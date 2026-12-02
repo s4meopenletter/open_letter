@@ -1,0 +1,19 @@
+# Local IDE and environment files
+.idea/
+.venv/
+venv/
+*.iml
+.DS_Store
+__pycache__/
+# Private configuration and raw exports must stay outside the public repository
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*.csv
+*.xlsx
+*.xls
+private/
